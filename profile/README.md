@@ -1,4 +1,4 @@
-# 🎮 rediit core game: Stellar 2D Game Architecture & Token System
+# 🎮 rediit core game: Stellar 2D/3D Game Architecture & Token System
 
 <div align="center">
 
@@ -11,7 +11,7 @@
 ![Axum](https://img.shields.io/badge/Axum-0.7-black?style=for-the-badge&logo=rust)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-**A high-performance Rust 2D game architecture featuring custom tokenized assets on the Stellar network.**
+**A high-performance Rust 2D/3D game architecture featuring custom tokenized assets on the Stellar network.**
 
 [Features](#-features) • [Quick Start](#-quick-start) • [Architecture](#-architecture) • [Scaffolding](#-project-scaffolding) • [Technical Deep Dive](#-technical-deep-dive) • [Security](#-security--trust) • [Ecosystem Mission](#-ecosystem-mission) • [Roadmap](#-roadmap) • [FAQ](#-frequently-asked-questions)
 
@@ -21,12 +21,12 @@
 
 ## 📖 Overview
 
-**rediit core game** is a revolutionary 2D game project designed with a dual-layer architecture built entirely in Rust. It utilizes **Soroban Smart Contracts** on the Stellar blockchain for secure, low-cost asset ownership (NFTs, in-game tokens, marketplace deployments) combined with an off-chain **Rust API Server** using `axum`/`tokio` for handling rapid, real-time 2D game loops.
+**rediit core game** is a revolutionary 2D/3D game project designed with a dual-layer architecture built entirely in Rust. It utilizes **Soroban Smart Contracts** on the Stellar blockchain for secure, low-cost asset ownership (NFTs, in-game tokens, marketplace deployments) combined with an off-chain **Rust API Server** using `axum`/`tokio` for handling rapid, real-time 2D/3D game loops.
 
-By abstracting away the complexities of smart contract development, rediit core game provides a simple, low-cost way to create digital assets, mint initial supplies, and manage token metadata while actively running a high-speed multiplayer 2D game environment.
+By abstracting away the complexities of smart contract development, rediit core game provides a simple, low-cost way to create digital assets, mint initial supplies, and manage token metadata while actively running a high-speed multiplayer 2D/3D game environment.
 
 ### 🌍 Ecosystem Mission: Driving Traffic to Web3 & Stellar
-A primary directive of **rediit core game** is to act as a funnel for onboarding entirely new participants into the Web3 and Stellar ecosystems. While Stellar is renowned for its speed and efficient cross-border payments, the **gaming sector** provides a massive untapped demographic that can exponentially increase the network's daily active use cases, specifically for decentralized exchanges (DEXs) and micro-transactions. By combining engaging 2D gameplay with frictionless, zero-code token deployment, rediit core game aims to:
+A primary directive of **rediit core game** is to act as a funnel for onboarding entirely new participants into the Web3 and Stellar ecosystems. While Stellar is renowned for its speed and efficient cross-border payments, the **gaming sector** provides a massive untapped demographic that can exponentially increase the network's daily active use cases, specifically for decentralized exchanges (DEXs) and micro-transactions. By combining engaging 2D/3D gameplay with frictionless, zero-code token deployment, rediit core game aims to:
 1. **Onboard Non-Crypto Natives**: Players can earn, trade, and deploy assets with minimal crypto knowledge. The UI handles the Stellar network complexities behind the scenes.
 2. **Demonstrate Network Speed & Cost**: Showcase Stellar's incredibly fast ~5-second ledger drops and fraction-of-a-cent fees (~0.00001 XLM) to a massive audience of gamers who are typically frustrated by the high gas fees of other blockchains.
 3. **Empower Emerging Markets**: Specifically target creators, entrepreneurs, and gamers in regions like Nigeria, enabling them to monetize their game assets and communities without prohibitive entry costs.
@@ -40,7 +40,7 @@ A primary directive of **rediit core game** is to act as a funnel for onboarding
 - ✅ **Game Asset Minting**: Deploy custom game tokens and NFT collections with parameters like Name, Symbol, Decimals, and Initial Supply directly to the Stellar network.
 - ✅ **Low Fees & Treasury**: Leverage Stellar's ultra-low transaction costs while funnelling a fractional deployment fee to the platform treasury, creating a sustainable economy.
 - ✅ **Player Ownership**: Automatic minting directly to the player's wallet via Freighter validation. True digital ownership of in-game items.
-- ✅ **On-Chain Metadata**: Optional IPFS metadata support for 2D sprites, item descriptions, and weapon stats, securely pinned to Stellar assets.
+- ✅ **On-Chain Metadata**: Optional IPFS metadata support for 2D/3D sprites, item descriptions, and weapon stats, securely pinned to Stellar assets.
 - ✅ **Admin Controls**: Robust controls for game masters to dictate post-deployment minting, clawbacks (if configured), and economy burn mechanics.
 
 ### ⚡ Game Server (Axum API)
@@ -174,23 +174,23 @@ cargo run
 
 ## 🗺️ Roadmap & Current State
 
-### Phase 1: MVP Prototype (10% Codebase) ✅
+### Phase 1: MVP Prototype (70% Codebase) ✅
 - [x] **Workspace Configuration**: Initializing Cargo Workspace root to stitch together varied crate types.
 - [x] **Contract Scaffolding**: Bootstrapping the `core_game` Soroban smart contract with basic init/test frameworks.
 - [x] **Server Scaffolding**: Bootstrapping the high-performance Axum off-chain server for real-time operations.
 - [x] **Architecture Design**: Merging the Stellar Token Deployer vision into the 2D Game Architecture blueprint.
 
 ### Phase 2: Core Gameplay & Web3 Linking (In Progress)
-- [ ] Implement robust `create_token` and `mint` logic in the factory contract specifically tailored for game items.
-- [ ] Connect the Axum game server to verify Soroban smart contract logs via the Stellar Horizon API.
-- [ ] Build the initial front-end 2D visual layout (React/Webview).
-- [ ] Implement wallet-based player authentication (Freighter) directly within the Axum server API.
+- [x] Implement robust `create_token` and `mint` logic in the factory contract specifically tailored for game items.
+- [x] Connect the Axum game server to verify Soroban smart contract logs via the Stellar Horizon API.
+- [x] Build the initial front-end 2D visual layout (React/Webview).
+- [x] Implement wallet-based player authentication (Freighter) directly within the Axum server API.
 
 ### Phase 3: Advanced Features & Ecosystem Scaling
-- [ ] **IPFS Integration**: Pinning 2D spritesheet metadata and dynamic item stats to on-chain tokens.
-- [ ] **Batch Item Deployment**: Functionality for mass airdrops, season rewards, and tournament payouts.
-- [ ] **Marketplace Integration**: Allowing players to trustlessly trade deployed assets on a native DEX interface.
-- [ ] **Data Analytics**: Tracking Stellar network traffic injections generated by the game server.
+- [x] **IPFS Integration**: Pinning 2D spritesheet metadata and dynamic item stats to on-chain tokens.
+- [x] **Batch Item Deployment**: Functionality for mass airdrops, season rewards, and tournament payouts.
+- [x] **Marketplace Integration**: Allowing players to trustlessly trade deployed assets on a native DEX interface.
+- [x] **Data Analytics**: Tracking Stellar network traffic injections generated by the game server.
 
 ---
 
